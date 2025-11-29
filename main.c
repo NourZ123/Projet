@@ -4,5 +4,6 @@
 int main()
 {
     printf("Hello world!\n");
+    printf("bonjour")
     return 0;
 }
